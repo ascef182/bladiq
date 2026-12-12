@@ -1,0 +1,8 @@
+# Varredura de segredos no CI (o repositório privado não tem a do GitHub de graça).
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Senhas e chaves falsas de fixtures de teste (ex.: segredo TOTP do RFC 6238)"
+targetRules = ["generic-api-key"]
+paths = ['''^tests/''']

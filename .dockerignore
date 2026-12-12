@@ -1,0 +1,9 @@
+node_modules
+.next
+.git
+.env
+.env.*
+coverage
+**/worker.env
+photos-ref
+.ULTIMASPEC.md

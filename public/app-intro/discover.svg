@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" fill="none">
+  <!-- IMAGEM PROVISÓRIA da introdução do app. Substituir por arte definitiva mantendo o nome do arquivo. -->
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d7347"/><stop offset="1" stop-color="#7fc29b"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#165836"/><stop offset="1" stop-color="#b9d8c5"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3a8660"/><stop offset="1" stop-color="#e3efe8"/></linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#131a15" flood-opacity=".16"/></filter>
+  </defs>
+  <circle cx="160" cy="176" r="136" fill="#d3e5da"/>
+  <rect x="24" y="14" width="272" height="44" rx="22" fill="#fff" stroke="#e3e7e4" filter="url(#s)"/>
+  <circle cx="52" cy="36" r="7" stroke="#1d7347" stroke-width="2.2"/><path d="m58 42 6 6" stroke="#1d7347" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="76" y="31" width="120" height="10" rx="5" fill="#cfd6d1"/>
+  <g filter="url(#s)">
+    <rect x="24" y="76" width="272" height="76" rx="18" fill="#fff" stroke="#e3e7e4"/>
+    <rect x="34" y="86" width="56" height="56" rx="14" fill="url(#g1)"/>
+    <rect x="104" y="92" width="110" height="11" rx="5.5" fill="#131a15"/><rect x="104" y="112" width="76" height="8" rx="4" fill="#9aa59e"/>
+    <rect x="104" y="126" width="62" height="14" rx="7" fill="#e3efe8"/>
+    <rect x="24" y="166" width="272" height="76" rx="18" fill="#fff" stroke="#e3e7e4"/>
+    <rect x="34" y="176" width="56" height="56" rx="14" fill="url(#g2)"/>
+    <rect x="104" y="182" width="96" height="11" rx="5.5" fill="#131a15"/><rect x="104" y="202" width="84" height="8" rx="4" fill="#9aa59e"/>
+    <rect x="104" y="216" width="70" height="14" rx="7" fill="#e3efe8"/>
+    <rect x="24" y="256" width="272" height="76" rx="18" fill="#fff" stroke="#e3e7e4"/>
+    <rect x="34" y="266" width="56" height="56" rx="14" fill="url(#g3)"/>
+    <rect x="104" y="272" width="118" height="11" rx="5.5" fill="#131a15"/><rect x="104" y="292" width="70" height="8" rx="4" fill="#9aa59e"/>
+    <rect x="104" y="306" width="54" height="14" rx="7" fill="#e3efe8"/>
+  </g>
+</svg>
