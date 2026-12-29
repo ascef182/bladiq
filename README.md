@@ -1,12 +1,10 @@
-> **Versão de portfólio** (cópia de 12/12/2026, sem histórico). O desenvolvimento
-> ativo acontece em um repositório privado; documentos de operação, auditorias e
-> planos comerciais foram removidos desta cópia.
+> **Portfolio snapshot** (copy from Dec 12, 2026, without history). Active development happens in a private
+> repository; operations docs, audits and business plans were removed from this copy.
 
 # Bladiq
 
-[![CI](https://github.com/ascef182/aparatus-barber/actions/workflows/ci.yml/badge.svg)](https://github.com/ascef182/aparatus-barber/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/ascef182/aparatus-barber/actions/workflows/codeql.yml/badge.svg)](https://github.com/ascef182/aparatus-barber/actions/workflows/codeql.yml)
-[![Last commit](https://img.shields.io/github/last-commit/ascef182/aparatus-barber)](https://github.com/ascef182/aparatus-barber/commits)
+[![CI](https://github.com/ascef182/bladiq/actions/workflows/ci.yml/badge.svg)](https://github.com/ascef182/bladiq/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/ascef182/bladiq/actions/workflows/codeql.yml/badge.svg)](https://github.com/ascef182/bladiq/actions/workflows/codeql.yml)
 ![License](https://img.shields.io/badge/license-proprietary-lightgrey)
 
 ![Next.js](https://img.shields.io/badge/Next.js_16-000000?logo=next.js&logoColor=white)
