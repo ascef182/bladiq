@@ -101,7 +101,7 @@ worker/         Standalone BullMQ worker process (reminders, transactional notif
 prisma/         Schema and migrations
 tests/          Vitest unit/integration + Playwright e2e, plus RLS/tenant-isolation/security suites
 scripts/        Operational scripts (env doctor, superadmin bootstrap, retention jobs, dev hosts)
-docs/           Architecture, deployment, environment, roadmap, and release documentation
+docs/           Architecture, environment, testing and data-retention documentation
 i18n/, messages/  next-intl locales (de, en, pt)
 ```
 
@@ -146,7 +146,7 @@ pnpm env:doctor
 
 Migrations are a release step and are deliberately not run by `next build`. Production must configure Cloudflare/proxy IP trust, Stripe webhooks, Resend, Cloudinary, Sentry/logging, backup drills, and the internal health secret before beta traffic.
 
-See the [deployment runbook](docs/DEPLOYMENT.md) for local workflows, provider callbacks, runtime-role password rotation, staging, and the production release gate.
+See the deployment runbook for local workflows, provider callbacks, runtime-role password rotation, staging, and the production release gate.
 
 ## Testing
 
@@ -161,18 +161,12 @@ See the [deployment runbook](docs/DEPLOYMENT.md) for local workflows, provider c
 | Doc | Covers |
 | --- | --- |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Tenant isolation model, Prisma scoping, RLS |
-| [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | Local workflows, provider callbacks, staging, release gate |
 | [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md) | Required environment variables per runtime |
-| [docs/RELEASE_CHECKLIST.md](docs/RELEASE_CHECKLIST.md) / [docs/RELEASE_READINESS.md](docs/RELEASE_READINESS.md) | Pre-release gates |
-| [docs/ROLLBACK.md](docs/ROLLBACK.md) | Rollback procedure |
-| [docs/INCIDENT_RESPONSE.md](docs/INCIDENT_RESPONSE.md) | Incident handling |
-| [docs/backup-restore.md](docs/backup-restore.md) | Backup/restore drills |
 | [docs/data-retention-policy.md](docs/data-retention-policy.md) | GDPR/LGPD retention and purge jobs |
 | [docs/PERFORMANCE_BASELINE.md](docs/PERFORMANCE_BASELINE.md) | Performance baselines |
-| [docs/ROADMAP-2026-08-01.md](docs/ROADMAP-2026-08-01.md) | Current roadmap |
 | [SECURITY.md](SECURITY.md) | Security invariants, reporting, release gate |
 | [PRODUCT.md](PRODUCT.md) | Audience, commercial model, boundaries, success measures |
 
 ## Current direction
 
-The launch wedge is Beauty Brazil, initially with 3-5 assisted design partners (specific city/region not yet fixed; see open decisions in `docs/marketing/plan.md`). Construction, electrician, medical, and dental categories remain in the database for compatibility but are not accepted by public onboarding. See [Product strategy](PRODUCT.md) and [current roadmap](docs/ROADMAP-2026-08-01.md).
+The launch wedge is Beauty Brazil, initially with 3-5 assisted design partners (specific city/region not yet fixed; see open decisions in `docs/marketing/plan.md`). Construction, electrician, medical, and dental categories remain in the database for compatibility but are not accepted by public onboarding. See [Product strategy](PRODUCT.md) and current roadmap.
